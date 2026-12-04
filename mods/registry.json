@@ -696,6 +696,8 @@
 				"tokens"
 			],
 			"addedAt": "2026-11-17"
+		},
+		{
 			"name": "cmd-mod-trevor",
 			"source": "ObaidNadeem/cmd-mod-trevor",
 			"description": "Your agent, but it talks like Trevor: volatile, loyal, bleeped. /trevor sets a 1-5 wanted level shown in the footer. Code, diffs and commits stay plain and professional.",
