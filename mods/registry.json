@@ -714,6 +714,28 @@
 				"keyboard"
 			],
 			"addedAt": "2026-11-27"
+		},
+		{
+			"name": "cmd-oauth-mod",
+			"source": "matthew-eth724/cmd-oauth-mod",
+			"description": "Log in to an OAuth-protected MCP server without a browser on this machine: open the link on your phone, paste the redirect back, and the token lands where Command Code's own MCP vault reads it.",
+			"author": {
+				"name": "matthew",
+				"github": "matthew-eth724"
+			},
+			"repo": "https://github.com/matthew-eth724/cmd-oauth-mod",
+			"kinds": [
+				"tool",
+				"command",
+				"hook"
+			],
+			"tags": [
+				"mcp",
+				"oauth",
+				"auth",
+				"cli"
+			],
+			"addedAt": "2026-12-05"
 		}
 	]
 }
