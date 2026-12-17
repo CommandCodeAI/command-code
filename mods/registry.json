@@ -714,6 +714,27 @@
 				"keyboard"
 			],
 			"addedAt": "2026-11-27"
+		},
+		{
+			"name": "desk-mod",
+			"source": "aliarain/desk-mod",
+			"description": "Turn an old phone or tablet into a live desk screen. Type /desk and scan the code: it shows what the agent is doing, context and tokens, and lets you allow or deny its requests with a tap. Stays on your Wi-Fi, no account.",
+			"author": {
+				"name": "Ali Arain",
+				"github": "aliarain"
+			},
+			"repo": "https://github.com/aliarain/desk-mod",
+			"kinds": [
+				"command",
+				"hook"
+			],
+			"tags": [
+				"second-screen",
+				"dashboard",
+				"approvals",
+				"phone"
+			],
+			"addedAt": "2026-12-18"
 		}
 	]
 }
