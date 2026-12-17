@@ -714,6 +714,27 @@
 				"keyboard"
 			],
 			"addedAt": "2026-11-27"
+		},
+		{
+			"name": "tv-mod",
+			"source": "aliarain/tv-mod",
+			"description": "A clean home screen for your TV. Pick one of six designs with /tv and it finds your Samsung, Android TV or Google TV and puts the design on it. Try every design in your browser first. /tv undo puts an Android TV back.",
+			"author": {
+				"name": "Ali Arain",
+				"github": "aliarain"
+			},
+			"repo": "https://github.com/aliarain/tv-mod",
+			"kinds": [
+				"command"
+			],
+			"tags": [
+				"tv",
+				"samsung-frame",
+				"android-tv",
+				"home-screen",
+				"design"
+			],
+			"addedAt": "2026-12-18"
 		}
 	]
 }
