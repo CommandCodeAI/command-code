@@ -714,6 +714,27 @@
 				"keyboard"
 			],
 			"addedAt": "2026-11-27"
+		},
+		{
+			"name": "wifi-mod",
+			"source": "aliarain/wifi-mod",
+			"description": "Find out why your Wi-Fi is slow. /wifi measures speed, signal, crowded channels and DNS on your Mac, then says in plain words what to change. /wifi dns switches to a faster DNS server after you say yes. macOS only.",
+			"author": {
+				"name": "Ali Arain",
+				"github": "aliarain"
+			},
+			"repo": "https://github.com/aliarain/wifi-mod",
+			"kinds": [
+				"command"
+			],
+			"tags": [
+				"wifi",
+				"network",
+				"speed-test",
+				"dns",
+				"macos"
+			],
+			"addedAt": "2026-12-18"
 		}
 	]
 }
