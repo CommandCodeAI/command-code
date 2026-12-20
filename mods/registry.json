@@ -714,6 +714,27 @@
 				"keyboard"
 			],
 			"addedAt": "2026-11-27"
+		},
+		{
+			"name": "cmd-mod-advisor",
+			"source": "DINOE-1/cmdc-advisor",
+			"description": "Advisor sub-agent preset for Command Code: consult a stronger reviewer model with the full conversation, with /advisor model and /advisor effort controls.",
+			"author": {
+				"name": "DINOE",
+				"github": "DINOE-1"
+			},
+			"repo": "https://github.com/DINOE-1/cmdc-advisor",
+			"kinds": [
+				"command",
+				"hook",
+				"flag"
+			],
+			"tags": [
+				"advisor",
+				"subagent",
+				"review"
+			],
+			"addedAt": "2026-12-20"
 		}
 	]
 }
