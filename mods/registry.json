@@ -714,6 +714,24 @@
 				"keyboard"
 			],
 			"addedAt": "2026-11-27"
+		},
+		{
+			"name": "wallaby-memory",
+			"source": "Dawncoral/wallaby-memory",
+			"description": "Use /recall to trace a decision to its source, /handoff to pick up saved work and /memory-check to find stale notes and broken links in a Wallaby Memory project.",
+			"author": {
+				"name": "Wallaby Token",
+				"github": "Dawncoral"
+			},
+			"repo": "https://github.com/Dawncoral/wallaby-memory",
+			"kinds": [
+				"command"
+			],
+			"tags": [
+				"memory",
+				"handoff",
+				"productivity"
+			]
 		}
 	]
 }
