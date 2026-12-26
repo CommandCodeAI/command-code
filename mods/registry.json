@@ -714,6 +714,27 @@
 				"keyboard"
 			],
 			"addedAt": "2026-11-27"
+		},
+		{
+			"name": "wakatime",
+			"source": "command-code-wakatime",
+			"npm": "command-code-wakatime",
+			"description": "Track Command Code CLI and Desktop coding activity in WakaTime with surface/version detection, model/effort formatting, exact AI line counts, and /wakatime status.",
+			"author": {
+				"name": "cpqueue",
+				"github": "cpqueue"
+			},
+			"repo": "https://github.com/cpqueue/command-code-wakatime",
+			"kinds": [
+				"hook",
+				"command"
+			],
+			"tags": [
+				"wakatime",
+				"time-tracking",
+				"analytics"
+			],
+			"addedAt": "2026-12-26"
 		}
 	]
 }
